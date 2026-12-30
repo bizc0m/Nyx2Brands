@@ -103,3 +103,9 @@ Le HTML, le CSS et le JavaScript originaux sont conservés sous
 la mise en page. Polices, icônes, vidéo et météo utilisent les URLs du Pen.
 Le contenu reste la démonstration originale ; ce n’est pas encore un adaptateur
 qui remplace l’interface Documents de Nyx. Le retour conserve l’espace Nyx ouvert.
+
+## Guide des composants
+
+Choisir une identité visuelle de démonstration, examiner les couleurs proposées puis comparer les composants dans les deux aperçus. Plusieurs images ne se chargent pas hors ligne dans cette révision.
+
+[Consulter le guide](docs/guide-interfaces.md)
